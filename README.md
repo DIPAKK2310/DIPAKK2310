@@ -3,7 +3,7 @@
 
 # Hi, I'm Dipak! 👋
 
-Fullstack Developer | DevOps Enthusiast | Problem Solver  
+Frontend / Full-Stack Developer | Problem Solver  
 
 I build **high-quality web applications** with scalable architectures, clean code, and modern DevOps practices.
 
@@ -19,12 +19,12 @@ I build **high-quality web applications** with scalable architectures, clean cod
 ## 🛠️ Tech Stack
 
 ### Frontend
-- **Languages & Frameworks:** JavaScript (ES6+), TypeScript, React , Go 
-- **Styling & UI:** CSS3, SASS (SCSS), Tailwind CSS, Bootstrap, Figma  
+- **Languages & Frameworks:** JavaScript (ES6+), TypeScript, React 
+- **Styling & UI:** CSS3, SASS (SCSS), Tailwind CSS, Bootstrap
 
 ### Backend
 - **Languages & Frameworks:** Node.js, Express, Fastify  
-- **Databases & Tools:** MongoDB, Firebase, REST APIs, SQL, NeonDB
+- **Databases & Tools:** MongoDB,  REST APIs, SQL, NeonDB
 
 ### DevOps & Deployment
 - **Version Control & CI/CD:** Git, GitHub, GitHub Actions  
