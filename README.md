@@ -23,7 +23,7 @@ I build **high-quality web applications** with scalable architectures, clean cod
 - **Styling & UI:** CSS3, SASS (SCSS), Tailwind CSS, Bootstrap
 
 ### Backend
-- **Languages & Frameworks:** Node.js, Express, Fastify  
+- **Languages & Frameworks:** Go, Node.js, Express, Fastify  
 - **Databases & Tools:** MongoDB,  REST APIs, SQL, NeonDB
 
 ### DevOps & Deployment
